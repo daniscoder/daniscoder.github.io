@@ -398,3 +398,5 @@ date,tag,asset,asset_id,count
 2026-11-29 20:39,gPad,gpad-setup.exe,797321096,1
 2026-11-29 20:39,gPad,gpad.tar.xz,797321092,5
 2026-11-29 20:39,ListQC,ListQC.exe,586128126,4
+2026-12-01 02:30,seisboard,seisboard-version.json,801116172,10
+2026-12-01 02:30,gPad,gpad-version.json,797321091,8

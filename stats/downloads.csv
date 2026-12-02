@@ -400,3 +400,6 @@ date,tag,asset,asset_id,count
 2026-11-29 20:39,ListQC,ListQC.exe,586128126,4
 2026-12-01 02:30,seisboard,seisboard-version.json,801116172,10
 2026-12-01 02:30,gPad,gpad-version.json,797321091,8
+2026-12-02 02:57,seisboard,seisboard-version.json,801116172,11
+2026-12-02 02:57,seisboard,seisboard.tar.xz,801115684,3
+2026-12-02 02:57,gPad,gpad-version.json,797321091,9

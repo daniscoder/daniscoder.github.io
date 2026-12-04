@@ -2,9 +2,8 @@ site_name: Утилиты обработчика сейсмических дан
 site_url: https://daniscoder.ru/
 site_author: Danis Arslanov
 site_description: >-
-  Небольшие программы-помощники к обработке сейсморазведочных данных:
-  обрезка снимков экрана, модель ВЧР по первым вступлениям, контур съемки,
-  классы удалений для регуляризации 3D. Windows и Linux, бесплатно.
+  Программы-помощники к обработке сейсморазведочных данных: обрезка снимков
+  экрана, модель ВЧР, контур съемки, классы удалений. Windows и Linux, бесплатно.
 copyright: '&copy; 2026 Danis Arslanov'
 
 theme:
@@ -68,8 +67,8 @@ plugins:
           site_name: Utilities for Seismic Data Processors
           site_description: >-
             Small helper programs for seismic data processing: screenshot
-            cropping, near-surface model from first breaks, survey outline,
-            offset classes for 3D regularization. Windows and Linux, free.
+            cropping, near-surface model, survey outline, offset classes.
+            Windows and Linux, free.
           nav_translations:
             Главная: Home
             Программы: Programs

@@ -26,7 +26,10 @@ SITEMAP_NS = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
 
 
 def sitemap_urls():
-    with urllib.request.urlopen(f'{SITE}/sitemap.xml', timeout=30) as response:
+    # WAF домена режет стандартный User-Agent python (403) - представляемся своим
+    request = urllib.request.Request(f'{SITE}/sitemap.xml',
+                                     headers={'User-Agent': 'daniscoder-site-indexnow/1.0'})
+    with urllib.request.urlopen(request, timeout=30) as response:
         root = ET.fromstring(response.read())
     return [loc.text.strip() for loc in root.iter(f'{SITEMAP_NS}loc')]
 

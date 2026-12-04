@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://daniscoder.github.io/sitemap.xml
+Sitemap: https://daniscoder.ru/sitemap.xml

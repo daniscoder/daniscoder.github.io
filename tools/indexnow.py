@@ -19,7 +19,7 @@ import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 
-SITE = 'https://daniscoder.github.io'
+SITE = 'https://daniscoder.ru'
 KEY = '4a2d5985590abb1c4714f7c0b9c5fc7c'
 ENDPOINT = 'https://api.indexnow.org/indexnow'
 SITEMAP_NS = '{http://www.sitemaps.org/schemas/sitemap/0.9}'

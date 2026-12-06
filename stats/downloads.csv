@@ -418,3 +418,8 @@ date,tag,asset,asset_id,count
 2026-12-04 20:57,seisboard,seisboard-legacy.tar.xz,828472499,1
 2026-12-04 20:57,seisboard,seisboard-version.json,828472917,9
 2026-12-05 07:59,gPad,gpad-version.json,797321091,14
+2026-12-06 07:46,polygon,polygon.exe,735086712,3
+2026-12-06 07:46,lmoToXY,lmoToXY.exe,640559817,4
+2026-12-06 07:46,histogram_for_reg,histogram_for_reg.exe,732381244,2
+2026-12-06 07:46,gPad,gPad.exe,585988082,5
+2026-12-06 07:46,ListQC,ListQC.exe,586128126,5

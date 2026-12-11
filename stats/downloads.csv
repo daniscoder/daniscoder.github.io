@@ -454,3 +454,10 @@ date,tag,asset,asset_id,count
 2026-12-10 23:02,seisboard,seisboard-setup.exe,856338071,1
 2026-12-10 23:02,seisboard,seisboard-version.json,856338510,14
 2026-12-11 14:05,seisboard,seisboard-version.json,856338510,19
+2026-12-11 15:20,seisboard,seisboard-demo-legacy.tar.xz,865700357,0
+2026-12-11 15:20,seisboard,seisboard-demo-setup.exe,865699864,0
+2026-12-11 15:20,seisboard,seisboard-demo.tar.xz,865699858,0
+2026-12-11 15:20,seisboard,seisboard-legacy.tar.xz,865699872,0
+2026-12-11 15:20,seisboard,seisboard-setup.exe,865699871,0
+2026-12-11 15:20,seisboard,seisboard-version.json,865700356,1
+2026-12-11 15:20,seisboard,seisboard.tar.xz,865699867,0

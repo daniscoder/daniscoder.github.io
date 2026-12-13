@@ -464,3 +464,10 @@ date,tag,asset,asset_id,count
 2026-12-12 09:43,seisboard,seisboard-legacy.tar.xz,865699872,1
 2026-12-12 09:43,seisboard,seisboard-version.json,865700356,8
 2026-12-12 09:43,gPad,gpad-version.json,797321091,19
+2026-12-13 21:53,seisboard,seisboard-demo-legacy.tar.xz,873810494,0
+2026-12-13 21:53,seisboard,seisboard-demo-setup.exe,873810176,0
+2026-12-13 21:53,seisboard,seisboard-demo.tar.xz,873810169,0
+2026-12-13 21:53,seisboard,seisboard-legacy.tar.xz,873810168,0
+2026-12-13 21:53,seisboard,seisboard-setup.exe,873810167,1
+2026-12-13 21:53,seisboard,seisboard-version.json,873810569,2
+2026-12-13 21:53,seisboard,seisboard.tar.xz,873810175,0

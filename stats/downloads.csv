@@ -472,3 +472,5 @@ date,tag,asset,asset_id,count
 2026-12-13 21:53,seisboard,seisboard-version.json,873810569,2
 2026-12-13 21:53,seisboard,seisboard.tar.xz,873810175,0
 2026-12-14 14:26,gPad,gpad-version.json,797321091,21
+2026-12-15 14:07,seisboard,seisboard-version.json,873810569,3
+2026-12-15 14:07,gPad,gpad-version.json,797321091,23

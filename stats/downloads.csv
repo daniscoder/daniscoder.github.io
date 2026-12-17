@@ -475,3 +475,7 @@ date,tag,asset,asset_id,count
 2026-12-15 14:07,seisboard,seisboard-version.json,873810569,3
 2026-12-15 14:07,gPad,gpad-version.json,797321091,23
 2026-12-17 13:24,gPad,gpad-version.json,797321091,24
+2026-12-17 22:13,polygon,polygon,735086715,7
+2026-12-17 22:13,polygon,polygon-legacy,735086710,7
+2026-12-17 22:13,histogram_for_reg,histogram_for_reg,732381243,10
+2026-12-17 22:13,histogram_for_reg,histogram_for_reg-legacy,732381245,8

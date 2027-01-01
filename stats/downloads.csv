@@ -510,3 +510,6 @@ date,tag,asset,asset_id,count
 2026-12-31 06:44,seisboard,seisboard-version.json,873810569,85
 2026-12-31 19:57,seisboard,seisboard-version.json,873810569,88
 2027-01-01 07:11,seisboard,seisboard-version.json,873810569,91
+2027-01-01 19:59,seisboard,seisboard-version.json,873810569,94
+2027-01-01 19:59,polygon,polygon,735086715,8
+2027-01-01 19:59,histogram_for_reg,histogram_for_reg-legacy,732381245,9
